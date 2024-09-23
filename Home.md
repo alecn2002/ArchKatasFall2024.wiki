@@ -7,3 +7,5 @@ Files from 2024-09-19 meeting Resources:
 [architecture-characteristics-worksheet.pdf](https://github.com/user-attachments/files/17097104/architecture-characteristics-worksheet.pdf)
 
 [architecture-styles-worksheet.pdf](https://github.com/user-attachments/files/17097105/architecture-styles-worksheet.pdf)
+
+[fall2024katasimportantdatescopy1726686785425.pdf](https://github.com/user-attachments/files/17097163/fall2024katasimportantdatescopy1726686785425.pdf)
