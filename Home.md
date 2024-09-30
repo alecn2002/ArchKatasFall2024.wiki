@@ -9,3 +9,5 @@ Files from 2024-09-19 meeting Resources:
 [architecture-styles-worksheet.pdf](https://github.com/user-attachments/files/17097105/architecture-styles-worksheet.pdf)
 
 [fall2024katasimportantdatescopy1726686785425.pdf](https://github.com/user-attachments/files/17097163/fall2024katasimportantdatescopy1726686785425.pdf)
+
+[todayskatasslides1726751953205.pdf](https://github.com/user-attachments/files/17189545/todayskatasslides1726751953205.pdf)
